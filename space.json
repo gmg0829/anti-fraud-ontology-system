@@ -1,0 +1,8 @@
+{
+  "description": "A working anti-fraud ontology system prototype (33 modules in 6 collapsible nav groups, unified metric caliber across modules, investigator annotation feedback into baseline/A-B/governance): business + governance (rule/feature/scenario/label/model/strategy/experiment) entities in one graph with uses/covers/hits/confirms/scores/includes/compares edges, model version metrics accumulated per version (precision/recall/AUC/calibration ECE/feature drift PSI/decay trend), strategy composition traceability (which rule versions + model versions + threshold set, with version diff), experiment history hanging on strategy versions (shadow reconciliation and small-traffic results沉淀, persisted), rule lab with hit-sample drill-down, threshold scan curves, rule conflict detection and rule lifecycle transitions (draft/shadow/online/offline, persisted), threshold linkage simulation (drag thresholds, recall/FPR/review volume/loss move together), data lineage from five business systems (mobile banking/corporate e-banking/corporate mobile/counter/treasury) fields through ontology attributes and features to rules/models and decision disposition with upstream/downstream and field-change impact analysis, investigator workbench with label feedback, six-layer decision engine, alert处置, metrics board, self-evolution, Agent case assistant, shadow reconciliation, decision trace, and audit log, on desensitized sample data with PoC-suggested thresholds.",
+  "entry": "client/dist/index.html",
+  "name": "Anti-Fraud Ontology System",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "anti-fraud-ontology-system"
+}
