@@ -4,4 +4,4 @@ app.db-shm
 app.db-wal
 client/dist/
 .bun-cache/
-*.tsbuildinfo
+*.tsbuildinfo*
